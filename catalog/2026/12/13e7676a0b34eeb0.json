@@ -1,0 +1,30 @@
+{
+ "id": "13e7676a0b34eeb0",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "تاب‌آوری و رقابت‌پذیری زنجیره ارزش شیر در ایران 1405/07/29 روجا کیان‌پور",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2361",
+ "published": "2026-12-07",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "تاب‌آوری و رقابت‌پذیری زنجیره ارزش شیر در ایران — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/225",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2208.pdf&source=ec",
+   "name": "2208.pdf",
+   "ext": "pdf",
+   "size": 1167101,
+   "sha256": "77d5b943cec4cce0b9f826776d72fb7e08bbd18aaf1d21fc2b66d6b3fd2bd15c",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202612-77d5b943ce.pdf"
+  }
+ ]
+}
