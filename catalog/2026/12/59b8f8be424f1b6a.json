@@ -1,0 +1,30 @@
+{
+ "id": "59b8f8be424f1b6a",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "اقتصادسنج (شماره 25) | شکاف بازارها؛ فرسایش تولید 1405/07/29 معاونت مطالعات اقتصادی و آینده پژوهی",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2362",
+ "published": "2026-12-07",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "اقتصادسنج (شماره 25) | شکاف بازارها؛ فرسایش تولید — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/224",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=fl_2209.pdf&source=ec",
+   "name": "fl_2209.pdf",
+   "ext": "pdf",
+   "size": 7961336,
+   "sha256": "ed1729bb56db7c53a8069d372159aecc50f5a2b1badd2bc747e8e3a813ceb3d1",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202612-ed1729bb56.pdf"
+  }
+ ]
+}
