@@ -2,10 +2,10 @@
  "id": "787afa9d65eb7233",
  "source": "research:7",
  "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
- "title": "وضعیت اشتغال زنان در ایران تحولات، سازوکارها و چالش‌های بازار کار زنان در دهه ۱۳۹۴–۱۴۰۴ اشتغال زنان در ایران طی دهه ۱۳۹۴–۱۴۰۴، در شرایطی که سطح تحصیلات و سرمایه انسانی زنان افزایش یافته، همچنان با شکاف عمیق میان ظرفیت انسانی و حضور اقتصادی آنان مواجه بوده است. نرخ مشارکت اقتصادی زنان از ۱۴.۴ درصد در سال ۱۳۹۴ به ۱۷.۶ درصد در سال ۱۳۹۷ افزایش یافت، اما این روند پایدار نماند و در سال ۱۴۰۴ … ادامه مطلب 1405/09/02",
+ "title": "وضعیت اشتغال زنان در ایران تحولات، سازوکارها و چالش‌های بازار کار زنان در دهه ۱۳۹۴–۱۴۰۴",
  "title_fa": null,
  "url": "https://economy.tccim.ir/fulldoc?nid=2383",
- "published": "2026-12-07",
+ "published": "2026-11-23",
  "first_seen": "2026-12-11T19:55:23Z",
  "type": "data",
  "topics": [
@@ -13,8 +13,19 @@
   "economy",
   "gender"
  ],
- "formats": [],
+ "formats": [
+  "PDF"
+ ],
  "summary": "وضعیت اشتغال زنان در ایران تحولات، سازوکارها و چالش‌های بازار کار زنان در دهه ۱۳۹۴–۱۴۰۴ — مطالعات اقتصادی اتاق بازرگانی تهران.",
- "telegram": "https://t.me/engaretracker/223",
- "files": []
+ "telegram": "https://t.me/engaretracker/241",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2020_1.pdf&source=ec",
+   "name": "2020_1.pdf",
+   "ext": "pdf",
+   "size": 1907564,
+   "sha256": "bf6bd048d49a30efd23d79187f70e9d1e57de108a574d84efa4e6f8b24c7ad24",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202611-bf6bd048d4.pdf"
+  }
+ ]
 }
