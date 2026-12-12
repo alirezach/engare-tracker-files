@@ -1,0 +1,31 @@
+{
+ "id": "63a7147ab418b240",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "حفظ و توسعه سهم ایران در بازار محصولات کشاورزی و غذایی عراق؛ تحلیل رقابتی و پیشنهادهای سیاستی",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2377",
+ "published": "2026-10-31",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "population",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "حفظ و توسعه سهم ایران در بازار محصولات کشاورزی و غذایی عراق؛ تحلیل رقابتی و پیشنهادهای سیاستی — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/235",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2212.pdf&source=ec",
+   "name": "2212.pdf",
+   "ext": "pdf",
+   "size": 1292786,
+   "sha256": "ed1117bab452bc689c1789e640186ec904ed25bd73b418b2e36da12d0f63e1b8",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202610-ed1117bab4.pdf"
+  }
+ ]
+}
