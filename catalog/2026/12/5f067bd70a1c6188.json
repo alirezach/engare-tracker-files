@@ -1,0 +1,30 @@
+{
+ "id": "5f067bd70a1c6188",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "چارچوب همکاری شرکت‌ها و تشکل‌های ایرانی با بنادر خارجی با تمرکز بر ترکیه 1405/07/26 محمد عبده ابطحی",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2360",
+ "published": "2026-12-07",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "چارچوب همکاری شرکت‌ها و تشکل‌های ایرانی با بنادر خارجی با تمرکز بر ترکیه — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/226",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2207.pdf&source=ec",
+   "name": "2207.pdf",
+   "ext": "pdf",
+   "size": 3580748,
+   "sha256": "451bb7479c7a1242cbfba4f0ec6eb2b11720e44f23f5b13699ce3da89cbdea77",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202612-451bb7479c.pdf"
+  }
+ ]
+}
