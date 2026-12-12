@@ -1,0 +1,30 @@
+{
+ "id": "b08b757f4ba25f03",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "سیاست‌های صنعتی در شرایط منازعه و پسامنازعه؛ چارچوبی برای اقدامات سازمان توسعه صنعتی ملل متحد (یونیدو) در حمایت از احیای صنعتی",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2359",
+ "published": "2026-10-18",
+ "first_seen": "2026-12-11T20:10:08Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "سیاست‌های صنعتی در شرایط منازعه و پسامنازعه؛ چارچوبی برای اقدامات سازمان توسعه صنعتی ملل متحد (یونیدو) در حمایت از احیای صنعتی — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/245",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2206_4.pdf&source=ec",
+   "name": "2206_4.pdf",
+   "ext": "pdf",
+   "size": 2143508,
+   "sha256": "e7cf077849c2633f3b9f44e6fb16dd4f8a578c11e0d2366f0a643a4b1dec06cb",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202610-e7cf077849.pdf"
+  }
+ ]
+}
