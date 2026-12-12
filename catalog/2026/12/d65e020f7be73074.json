@@ -1,0 +1,30 @@
+{
+ "id": "d65e020f7be73074",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "ایران و افغانستان در زنجیره‌های ارزش منطقه‌ای؛ ظرفیت‌های تجاری، پیوندهای تولیدی و الزامات دسترسی به بازارهای ثالث",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2357",
+ "published": "2026-10-10",
+ "first_seen": "2026-12-11T20:10:08Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "ایران و افغانستان در زنجیره‌های ارزش منطقه‌ای؛ ظرفیت‌های تجاری، پیوندهای تولیدی و الزامات دسترسی به بازارهای ثالث — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/232",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2205.pdf&source=ec",
+   "name": "2205.pdf",
+   "ext": "pdf",
+   "size": 3084478,
+   "sha256": "7e33141ad1b485dc24c8074162a37644b52bd946ac5f81d3a5971c323313a076",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202610-7e33141ad1.pdf"
+  }
+ ]
+}
