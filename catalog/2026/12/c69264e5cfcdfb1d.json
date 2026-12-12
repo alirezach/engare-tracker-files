@@ -1,0 +1,30 @@
+{
+ "id": "c69264e5cfcdfb1d",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "اقتصاد قزاقستان و ظرفیت‌های همکاری ایران در زنجیره نفت و گاز",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2354",
+ "published": "2026-09-21",
+ "first_seen": "2026-12-11T20:10:08Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "اقتصاد قزاقستان و ظرفیت‌های همکاری ایران در زنجیره نفت و گاز — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/229",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2203_3.pdf&source=ec",
+   "name": "2203_3.pdf",
+   "ext": "pdf",
+   "size": 3135276,
+   "sha256": "2ad9aae98ca489e1c852abea9b763178f22f836c296f71789f8cef7c0ab040ef",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202609-2ad9aae98c.pdf"
+  }
+ ]
+}
