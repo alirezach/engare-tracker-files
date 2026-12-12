@@ -1,0 +1,30 @@
+{
+ "id": "9ffdde3b90946252",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "اقتصاد و تجارت خارجی لهستان، بررسی روابط تجاری با ایران و ظرفیت‌های همکاری اقتصادی",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2387",
+ "published": "2026-11-29",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "research",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "اقتصاد و تجارت خارجی لهستان، بررسی روابط تجاری با ایران و ظرفیت‌های همکاری اقتصادی — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/243",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2220.pdf&source=ec",
+   "name": "2220.pdf",
+   "ext": "pdf",
+   "size": 2635314,
+   "sha256": "b2b58bd2de4ed8265f08e885303ceca736207b6b3da817f408f2885dfbe616d9",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202611-b2b58bd2de.pdf"
+  }
+ ]
+}
