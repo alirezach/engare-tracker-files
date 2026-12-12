@@ -1,0 +1,30 @@
+{
+ "id": "50e5d2b446842bf7",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "اقتصادسنج (شماره 26) | صعود شاخص‌ها؛ تنگنای تولید",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2379",
+ "published": "2026-11-18",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "اقتصادسنج (شماره 26) | صعود شاخص‌ها؛ تنگنای تولید — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/237",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=fl_2215.pdf&source=ec",
+   "name": "fl_2215.pdf",
+   "ext": "pdf",
+   "size": 4874558,
+   "sha256": "da81f8275aead69b6e32179bfa27fbb5b5a03622c20db10a5865cd6d172a1af8",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202611-da81f8275a.pdf"
+  }
+ ]
+}
