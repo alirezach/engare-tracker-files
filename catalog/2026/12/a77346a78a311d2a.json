@@ -1,0 +1,30 @@
+{
+ "id": "a77346a78a311d2a",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "اقتصادسنج (شماره 24)؛ تجارت در عصر عسرت",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2356",
+ "published": "2026-10-07",
+ "first_seen": "2026-12-11T20:10:08Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "اقتصادسنج (شماره 24)؛ تجارت در عصر عسرت — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/231",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=fl_2205.pdf&source=ec",
+   "name": "fl_2205.pdf",
+   "ext": "pdf",
+   "size": 2156643,
+   "sha256": "e26058484072d3882b892e66498c454c26e3201b0dd7a88edb1d377d795ac300",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202610-e260584840.pdf"
+  }
+ ]
+}
