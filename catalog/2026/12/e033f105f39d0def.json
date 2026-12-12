@@ -1,0 +1,31 @@
+{
+ "id": "e033f105f39d0def",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "از آموزش مهارت تا کاربست در بنگاه ؛ مطالعه تطبیقی نظام‌های توسعه مهارت و راهبردهای اصلاح پیوند آموزش و بازار کار در ایران",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2381",
+ "published": "2026-11-21",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "research",
+ "topics": [
+  "labour",
+  "economy",
+  "education"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "از آموزش مهارت تا کاربست در بنگاه ؛ مطالعه تطبیقی نظام‌های توسعه مهارت و راهبردهای اصلاح پیوند آموزش و بازار کار در ایران — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/239",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=fl_2217-3.pdf&source=ec",
+   "name": "fl_2217-3.pdf",
+   "ext": "pdf",
+   "size": 1457848,
+   "sha256": "42769a6de876a196f63c62bfc79c460562eca257f111f04f7ef735d1a6b82266",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202611-42769a6de8.pdf"
+  }
+ ]
+}
