@@ -1,0 +1,30 @@
+{
+ "id": "5017c2fc1d23afbe",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "بازار مصالح ساختمانی عراق؛ جایگاه ایران، تحولات رقابتی و فرصت‌های توسعه صادرات",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2382",
+ "published": "2026-11-22",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "بازار مصالح ساختمانی عراق؛ جایگاه ایران، تحولات رقابتی و فرصت‌های توسعه صادرات — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/240",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2218.pdf&source=ec",
+   "name": "2218.pdf",
+   "ext": "pdf",
+   "size": 1541566,
+   "sha256": "f91c93e6e0bff7e660bd101a7739d9137a5f5032d961301ba70b03027d4d7179",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202611-f91c93e6e0.pdf"
+  }
+ ]
+}
