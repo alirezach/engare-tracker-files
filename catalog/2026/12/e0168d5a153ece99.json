@@ -1,0 +1,30 @@
+{
+ "id": "e0168d5a153ece99",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "چین؛ نگاهی بر اقتصاد، تجارت خارجی و فرصت‌های همکاری تجاری و سرمایه‌گذاری با ایران",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2376",
+ "published": "2026-10-28",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "چین؛ نگاهی بر اقتصاد، تجارت خارجی و فرصت‌های همکاری تجاری و سرمایه‌گذاری با ایران — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/234",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=fl_2211_3.pdf&source=ec",
+   "name": "fl_2211_3.pdf",
+   "ext": "pdf",
+   "size": 2588914,
+   "sha256": "3d263a09733c83697351ece9ff754ef9d7cd9042cd81c3370b6f71a1353ce8dd",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202610-3d263a0973.pdf"
+  }
+ ]
+}
