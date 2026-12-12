@@ -1,0 +1,30 @@
+{
+ "id": "70ed4c98f007601a",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "تاب‌آوری زنجیره ارزش خوراک دام، طیور و آبزیان ایران؛ از وابستگی نهاده‌ای تا مدیریت ریسک شبکه‌ای",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2380",
+ "published": "2026-11-21",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "تاب‌آوری زنجیره ارزش خوراک دام، طیور و آبزیان ایران؛ از وابستگی نهاده‌ای تا مدیریت ریسک شبکه‌ای — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/238",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=fl_2216_1.pdf&source=ec",
+   "name": "fl_2216_1.pdf",
+   "ext": "pdf",
+   "size": 1209065,
+   "sha256": "1fc2f98b349751c7ba69d11497cc1c667e9d02ecb5d26cd46313cd71fd6113fc",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202611-1fc2f98b34.pdf"
+  }
+ ]
+}
