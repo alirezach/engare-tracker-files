@@ -1,0 +1,31 @@
+{
+ "id": "7144a8a9c98a28cd",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "فرصت‌های توسعه همکاری‌های اقتصادی و تجاری ایران و افغانستان؛ ظرفیت‌های بخشی و الزامات تحقق",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2386",
+ "published": "2026-11-25",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "health",
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "فرصت‌های توسعه همکاری‌های اقتصادی و تجاری ایران و افغانستان؛ ظرفیت‌های بخشی و الزامات تحقق — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/242",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=fl_2219-5.pdf&source=ec",
+   "name": "fl_2219-5.pdf",
+   "ext": "pdf",
+   "size": 3358799,
+   "sha256": "13a5d34ffed9631b23a63ee260675426552680853f35eeabc0144c818ad9ca4c",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202611-13a5d34ffe.pdf"
+  }
+ ]
+}
