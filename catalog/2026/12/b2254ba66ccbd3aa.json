@@ -1,0 +1,30 @@
+{
+ "id": "b2254ba66ccbd3aa",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "کاربرد هوش مصنوعی در ارتقای بهره‌وری بخش صنعت ایران",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2375",
+ "published": "2026-10-27",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "کاربرد هوش مصنوعی در ارتقای بهره‌وری بخش صنعت ایران — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/233",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2210.pdf&source=ec",
+   "name": "2210.pdf",
+   "ext": "pdf",
+   "size": 4037554,
+   "sha256": "dcfccd7c7b10730e59dfba8a94086eae0f216afbc731eb82e08c0021a1a7fe03",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202610-dcfccd7c7b.pdf"
+  }
+ ]
+}
