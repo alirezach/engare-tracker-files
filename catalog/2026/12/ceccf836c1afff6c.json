@@ -1,0 +1,31 @@
+{
+ "id": "ceccf836c1afff6c",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "ارزیابی بازار اقتصاد دیجیتال افغانستان فرصت‌ها، الزامات و نقشه راه عملیاتی حضور شرکت‌های ایرانی",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2378",
+ "published": "2026-11-09",
+ "first_seen": "2026-12-11T19:55:23Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "ارزیابی بازار اقتصاد دیجیتال افغانستان فرصت‌ها، الزامات و نقشه راه عملیاتی حضور شرکت‌های ایرانی — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/236",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2214.pdf&source=ec",
+   "name": "2214.pdf",
+   "ext": "pdf",
+   "size": 2588830,
+   "sha256": "67abcd022fe821491d32578f032a1f86681afb82e7f521c27b00d6cfb67f7380",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202611-67abcd022f.pdf"
+  }
+ ]
+}
