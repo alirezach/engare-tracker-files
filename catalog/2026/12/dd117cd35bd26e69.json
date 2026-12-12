@@ -1,0 +1,30 @@
+{
+ "id": "dd117cd35bd26e69",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "معماری بازیابی میراث ؛ حفاظت، ترمیم و احیای میراث فرهنگی و جامعه در شرایط جنگ و پساجنگ",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2355",
+ "published": "2026-10-07",
+ "first_seen": "2026-12-11T20:10:08Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "معماری بازیابی میراث ؛ حفاظت، ترمیم و احیای میراث فرهنگی و جامعه در شرایط جنگ و پساجنگ — مطالعات اقتصادی اتاق بازرگانی تهران.",
+ "telegram": "https://t.me/engaretracker/230",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2204.pdf&source=ec",
+   "name": "2204.pdf",
+   "ext": "pdf",
+   "size": 1965276,
+   "sha256": "a66c7441eadcbc9692e67d446af703908883683cc16c4009fd5e066550b3e579",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202610-a66c7441ea.pdf"
+  }
+ ]
+}
