@@ -1,0 +1,30 @@
+{
+ "id": "602ea06c35dc9a0f",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "چکیده نتایج طرح آمارگیری از نیروی کار - تابستان 1405",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/58330",
+ "published": "2026-12-06",
+ "first_seen": "2026-12-13T03:51:44Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "زمان آماری: تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: چکیده",
+ "telegram": "https://t.me/engaretracker/246",
+ "files": [
+  {
+   "url": "https://amar.org.ir/LinkClick.aspx?fileticket=yrKPOvxPyGk%3D&tabid=182&portalid=0&mid=1576&forcedownload=true",
+   "name": "4b4abea0849e4eb09bb1a57122596f8a.pdf",
+   "ext": "pdf",
+   "size": 484237,
+   "sha256": "2a34369bed75a49903263d1d7f621518307aa75cc671ebbebc254560358d05c9",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-2a34369bed.pdf"
+  }
+ ]
+}
