@@ -1,0 +1,30 @@
+{
+ "id": "124e5a1bca8dee20",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "متوسط قیمت کالاهای خوراکی منتخب در مناطق شهری کشور - آبان 1405",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/58332",
+ "published": "2026-12-06",
+ "first_seen": "2026-12-13T03:51:44Z",
+ "type": "data",
+ "topics": [
+  "prices",
+  "population"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "زمان آماری: آبان 1405 · دوره: ماهانه · نوع: گزارش",
+ "telegram": "https://t.me/engaretracker/248",
+ "files": [
+  {
+   "url": "https://amar.org.ir/LinkClick.aspx?fileticket=elryDogYN1s%3D&tabid=182&portalid=0&mid=1576&forcedownload=true",
+   "name": "d844502471044261a8ae0dc55be05d1a.pdf",
+   "ext": "pdf",
+   "size": 384698,
+   "sha256": "9351980aaf46a87ccb02d6867100f153d0819418d3c732f3e8ef645709b74c82",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-9351980aaf.pdf"
+  }
+ ]
+}
