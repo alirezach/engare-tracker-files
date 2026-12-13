@@ -1,0 +1,30 @@
+{
+ "id": "df7309400a8313d9",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سهم شاغلان 15 ساله و بیش تر بخش صنعت کل کشور به تفکیک فصول",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22578",
+ "published": "2026-12-08",
+ "first_seen": "2026-12-13T03:47:10Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: بهار 1384 تا تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/258",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/1703y111330502-14050917163512.xlsx",
+   "name": "1703y111330502-14050917163512.xlsx",
+   "ext": "xlsx",
+   "size": 11638,
+   "sha256": "5534927cabb64945bc84151981e7555c4edf7aeb22da6b438c3fee100a0ea978",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-5534927cab.xlsx"
+  }
+ ]
+}
