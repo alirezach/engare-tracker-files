@@ -1,0 +1,30 @@
+{
+ "id": "054e0ffb7d02e439",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سهم شاغلان 15 ساله و بیش تر بخش خدمات مناطق شهری به تفکیک فصول",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22582",
+ "published": "2026-12-08",
+ "first_seen": "2026-12-13T03:47:10Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: بهار 1384 تا تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/262",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/1703y111730502-14050917164248.xlsx",
+   "name": "1703y111730502-14050917164248.xlsx",
+   "ext": "xlsx",
+   "size": 11644,
+   "sha256": "f2e11408233e831c2c8870474b7205f25d69ececb0511f5dc1f10a09ddde8aa3",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-f2e1140823.xlsx"
+  }
+ ]
+}
