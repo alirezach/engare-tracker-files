@@ -1,0 +1,30 @@
+{
+ "id": "45b7214a89bef62e",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "نرخ بیکاری جمعیت 15 ساله و بیش تر کل کشور به تفکیک فصول",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22572",
+ "published": "2026-12-08",
+ "first_seen": "2026-12-13T03:47:10Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: بهار 1384 تا تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/249",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/1703y110430502-14050917161855.xlsx",
+   "name": "1703y110430502-14050917161855.xlsx",
+   "ext": "xlsx",
+   "size": 12445,
+   "sha256": "fa5ab719a7df8970271963cfb75252ed5877387763a6f53ba62a47566cba62c6",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-fa5ab719a7.xlsx"
+  }
+ ]
+}
