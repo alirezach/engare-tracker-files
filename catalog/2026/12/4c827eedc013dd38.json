@@ -1,0 +1,30 @@
+{
+ "id": "4c827eedc013dd38",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "نرخ بیکاری جوانان 24- 15 ساله و بیش تر مناطق روستایی به تفکیک فصول",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/21886",
+ "published": "2026-12-08",
+ "first_seen": "2026-12-13T03:47:10Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: بهار 1384 تا تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/254",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/1703y110930502-14050917162813.xlsx",
+   "name": "1703y110930502-14050917162813.xlsx",
+   "ext": "xlsx",
+   "size": 12669,
+   "sha256": "ffc93621f7a5dbb3e10e5a7e91e8d8fe8480dd7e84df07b3a6b4e5a04d5aa8fa",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-ffc93621f7.xlsx"
+  }
+ ]
+}
