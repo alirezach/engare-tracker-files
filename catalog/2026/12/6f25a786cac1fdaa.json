@@ -1,0 +1,30 @@
+{
+ "id": "6f25a786cac1fdaa",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سهم شاغلان 15 ساله و بیش تر بخش صنعت مناطق روستایی به تفکیک فصول",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22580",
+ "published": "2026-12-08",
+ "first_seen": "2026-12-13T03:47:10Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: بهار 1384 تا تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/260",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/1703y111530502-14050917163902.xlsx",
+   "name": "1703y111530502-14050917163902.xlsx",
+   "ext": "xlsx",
+   "size": 11551,
+   "sha256": "274b524fa890524960b270b34094b705f285892c081c108d0667314c24547b84",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-274b524fa8.xlsx"
+  }
+ ]
+}
