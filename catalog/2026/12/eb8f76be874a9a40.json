@@ -1,0 +1,30 @@
+{
+ "id": "eb8f76be874a9a40",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "شاخص قیمت مصرف کننده - آبان 1405 (100=1400)",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/58331",
+ "published": "2026-12-06",
+ "first_seen": "2026-12-13T03:51:44Z",
+ "type": "data",
+ "topics": [
+  "prices",
+  "population"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "زمان آماری: آبان 1405 · دوره: ماهانه · نوع: گزارش",
+ "telegram": "https://t.me/engaretracker/247",
+ "files": [
+  {
+   "url": "https://amar.org.ir/LinkClick.aspx?fileticket=wA-p2VhYg7E%3D&tabid=182&portalid=0&mid=1576&forcedownload=true",
+   "name": "ae4353f92b424fd7b124faf5acd9aef6.pdf",
+   "ext": "pdf",
+   "size": 597317,
+   "sha256": "e19e153f929c8d7dafea0b4a573bc0a370d35f51d372219feae9673bc00d21a3",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-e19e153f92.pdf"
+  }
+ ]
+}
