@@ -1,0 +1,30 @@
+{
+ "id": "3d52377de0bc27d9",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "نرخ مشارکت اقتصادی جمعیت 15 ساله و بیش تر کل کشور به تفکیک فصول",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22569",
+ "published": "2026-12-08",
+ "first_seen": "2026-12-13T03:51:44Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: بهار 1384 تا تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/264",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/1703y110130502-14050917160730.xlsx",
+   "name": "1703y110130502-14050917160730.xlsx",
+   "ext": "xlsx",
+   "size": 12635,
+   "sha256": "21284c596027e5cf480aae4f0da177aa033cf818587ad168fbd545eb4eb5db6c",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-21284c5960.xlsx"
+  }
+ ]
+}
