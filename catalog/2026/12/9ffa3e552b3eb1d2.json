@@ -1,0 +1,30 @@
+{
+ "id": "9ffa3e552b3eb1d2",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سهم شاغلان 15 ساله و بیش تر بخش صنعت مناطق شهری به تفکیک فصول",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22579",
+ "published": "2026-12-08",
+ "first_seen": "2026-12-13T03:47:10Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: بهار 1384 تا تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/259",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/1703y111430502-14050917163703.xlsx",
+   "name": "1703y111430502-14050917163703.xlsx",
+   "ext": "xlsx",
+   "size": 11627,
+   "sha256": "d31a52e1e5196cfa77b05c926d46e41582dcb5edb536c28a7a8ce25445f8412f",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-d31a52e1e5.xlsx"
+  }
+ ]
+}
