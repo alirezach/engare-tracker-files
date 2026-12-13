@@ -1,0 +1,30 @@
+{
+ "id": "0df0e69d91aebab2",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "نرخ بیکاری جوانان 24-15 ساله کل کشور به تفکیک فصول",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/21889",
+ "published": "2026-12-08",
+ "first_seen": "2026-12-13T03:47:10Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: بهار 1384 تا تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/252",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/1703y110730502-14050917162426.xlsx",
+   "name": "1703y110730502-14050917162426.xlsx",
+   "ext": "xlsx",
+   "size": 12568,
+   "sha256": "4e1aaecb49b019382aff3c60e301d6e1373c6566da62ef52df20582c3bb2e60c",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-4e1aaecb49.xlsx"
+  }
+ ]
+}
