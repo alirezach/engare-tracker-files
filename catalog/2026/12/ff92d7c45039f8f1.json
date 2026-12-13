@@ -1,0 +1,30 @@
+{
+ "id": "ff92d7c45039f8f1",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "نرخ بیکاری جمعیت 15 ساله و بیش تر مناطق شهری به تفکیک فصول",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22573",
+ "published": "2026-12-08",
+ "first_seen": "2026-12-13T03:47:10Z",
+ "type": "data",
+ "topics": [
+  "labour",
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: بهار 1384 تا تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/250",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/1703y110530502-14050917162046.xlsx",
+   "name": "1703y110530502-14050917162046.xlsx",
+   "ext": "xlsx",
+   "size": 12439,
+   "sha256": "9ac500d644e3ccdb9082e5f1db4d8b167aa2539cc8acbd9e0c052934c6dca653",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-9ac500d644.xlsx"
+  }
+ ]
+}
