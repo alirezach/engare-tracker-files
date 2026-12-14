@@ -1,0 +1,29 @@
+{
+ "id": "6a84818797c9a3bc",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد سفرهای بومی با اقامت شبانه به تفکیک اهداف اصلی گردشگری",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22469",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/279",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_safar_domestic_overnight_main-purpose_y1404-14050922130250.xlsx",
+   "name": "ts_safar_domestic_overnight_main-purpose_y1404-14050922130250.xlsx",
+   "ext": "xlsx",
+   "size": 13347,
+   "sha256": "3b3e9240102acb96004e54a97812c1189a336406e5cbbe64187705421e234d4b",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-3b3e924010.xlsx"
+  }
+ ]
+}
