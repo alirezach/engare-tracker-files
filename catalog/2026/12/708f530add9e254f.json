@@ -1,0 +1,29 @@
+{
+ "id": "708f530add9e254f",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "قیمت فروش محصولات و هزینه خدمات کشاورزی در مناطق روستایی کشور - تابستان 1405",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/58334",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "زمان آماری: تابستان 1405 · دوره: فصلی/ سه‌ماه یکبار · نوع: نشریه",
+ "telegram": "https://t.me/engaretracker/292",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ne_gheymat_forush_keshavarzi_1405-02-14050922155021.xls",
+   "name": "ne_gheymat_forush_keshavarzi_1405-02-14050922155021.xls",
+   "ext": "xls",
+   "size": 398848,
+   "sha256": "afc96ea9ffdef66102aaadf46921ba374a8893301fdd5e58e32a6fc03b89ea67",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-afc96ea9ff.xls"
+  }
+ ]
+}
