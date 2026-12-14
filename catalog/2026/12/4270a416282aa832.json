@@ -1,0 +1,29 @@
+{
+ "id": "4270a416282aa832",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد کل سفرهای بومی به تفکیک نوع وسیله نقلیه اصلی مورد استفاده برای برگشت",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22473",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/271",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_kol_safar_domestic_transport_bargasht_y1404.-14050922123409.xlsx",
+   "name": "ts_kol_safar_domestic_transport_bargasht_y1404.-14050922123409.xlsx",
+   "ext": "xlsx",
+   "size": 13687,
+   "sha256": "a870a4e0915f6b0f369b7414e5f0200d06b415625bd1aadcdb0525465cbb03cc",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-a870a4e091.xlsx"
+  }
+ ]
+}
