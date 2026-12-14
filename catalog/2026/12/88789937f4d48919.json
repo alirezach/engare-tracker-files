@@ -1,0 +1,29 @@
+{
+ "id": "88789937f4d48919",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد سفرهای بومی با اقامت شبانه به تفکیک نوع وسیله نقلیه اصلی مورد استفاده برای برگشت",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22474",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/281",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_safar_domestic_same%20day_transpot_bargasht_y1404-14050922130604.xlsx",
+   "name": "ts_safar_domestic_same day_transpot_bargasht_y1404-14050922130604.xlsx",
+   "ext": "xlsx",
+   "size": 13763,
+   "sha256": "e096e6237d86be8a86fa556cd685bb4213a6f4203cf2182e8d2d1293672a55c6",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-e096e6237d.xlsx"
+  }
+ ]
+}
