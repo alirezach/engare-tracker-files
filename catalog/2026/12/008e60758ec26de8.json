@@ -1,0 +1,29 @@
+{
+ "id": "008e60758ec26de8",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی هزینه کل سفرهای بومی خانوارها به تفکیک اقلام اصلی هزینه",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/21841",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/267",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_hazine_kol_safar_domestic_aghlam_asli_y1404-14050922121503.xlsx",
+   "name": "ts_hazine_kol_safar_domestic_aghlam_asli_y1404-14050922121503.xlsx",
+   "ext": "xlsx",
+   "size": 14433,
+   "sha256": "6c624b939126bbd057f5bdff51ccb443b2a113ef4b837fca2c1e4f6fcab1c33a",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-6c624b9391.xlsx"
+  }
+ ]
+}
