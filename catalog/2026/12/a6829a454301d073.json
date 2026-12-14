@@ -1,0 +1,29 @@
+{
+ "id": "a6829a454301d073",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد سفرهای بومی به تفکیک نوع سفر",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/21836",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/278",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_safar_domestic_noe_safar_y1404-14050922125934.xlsx",
+   "name": "ts_safar_domestic_noe_safar_y1404-14050922125934.xlsx",
+   "ext": "xlsx",
+   "size": 12103,
+   "sha256": "333ebba45f65b53a564e66bfb88094a6329dd7b149e05c1e040bf847a1e7e054",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-333ebba45f.xlsx"
+  }
+ ]
+}
