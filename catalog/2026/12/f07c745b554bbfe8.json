@@ -1,0 +1,38 @@
+{
+ "id": "f07c745b554bbfe8",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "نتایج آمارگیری از گردشگران ملی - سال 1404",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/58333",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "PDF",
+  "XLSX"
+ ],
+ "summary": "زمان آماری: سال 1404 · دوره: سالانه · نوع: نشریه",
+ "telegram": "https://t.me/engaretracker/291",
+ "files": [
+  {
+   "url": "https://amar.org.ir/LinkClick.aspx?fileticket=91esR333zCE%3D&tabid=182&portalid=0&mid=1576&forcedownload=true",
+   "name": "2c955d8ef69c4bfaa6bc787ac7d9c3ca.pdf",
+   "ext": "pdf",
+   "size": 1090998,
+   "sha256": "e6ef7754b6f890a981faf088b8b84d1e8d47a4f9b8b8b3008788776f5b1f700a",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-e6ef7754b6.pdf"
+  },
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ne_gardeshgaran_melli_year1404-14050922153748.xlsx",
+   "name": "ne_gardeshgaran_melli_year1404-14050922153748.xlsx",
+   "ext": "xlsx",
+   "size": 94041,
+   "sha256": "cd74c4940625489bc2c8f1b840620f845d70adcfff757ccf24e1bbf626c87649",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-cd74c49406.xlsx"
+  }
+ ]
+}
