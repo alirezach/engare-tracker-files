@@ -1,0 +1,29 @@
+{
+ "id": "c189f2abcaa5c2c6",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد کل سفرهای بومی به تفکیک نوع وسیله نقلیه اصلی مورد استفاده برای رفت",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22470",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/272",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_kol_safar_domestic_transport_raft_y1404.-14050922124453.xlsx",
+   "name": "ts_kol_safar_domestic_transport_raft_y1404.-14050922124453.xlsx",
+   "ext": "xlsx",
+   "size": 13647,
+   "sha256": "f32ff76e3194c22d1d19293ab7e4e54e81b9d77619a2917a2a52a1885c5eec52",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-f32ff76e31.xlsx"
+  }
+ ]
+}
