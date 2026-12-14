@@ -1,0 +1,29 @@
+{
+ "id": "17e409e492dd4a64",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد کل سفرهای انجام شده به تفکیک استان های بازدید شده",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22499",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/273",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_kol_safar_ostan_bazdid_y1404.-14050922124626.xlsx",
+   "name": "ts_kol_safar_ostan_bazdid_y1404.-14050922124626.xlsx",
+   "ext": "xlsx",
+   "size": 19315,
+   "sha256": "f7f945b1c20c14c380e40839e906717f6555c3a606e5b7d45474bdb15bac414c",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-f7f945b1c2.xlsx"
+  }
+ ]
+}
