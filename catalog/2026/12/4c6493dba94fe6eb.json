@@ -1,0 +1,29 @@
+{
+ "id": "4c6493dba94fe6eb",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد کل سفرهای انجام شده به تفکیک استان مقصد",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22495",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/274",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_kol_safar_ostan_maghsad_y1404.-14050922124808.xlsx",
+   "name": "ts_kol_safar_ostan_maghsad_y1404.-14050922124808.xlsx",
+   "ext": "xlsx",
+   "size": 18915,
+   "sha256": "65f7fc7afda8b2a7ba95f7ba4a59c5de040874d0a239538240eb650b996cdac6",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-65f7fc7afd.xlsx"
+  }
+ ]
+}
