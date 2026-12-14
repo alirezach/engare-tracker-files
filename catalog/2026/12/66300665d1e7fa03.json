@@ -1,0 +1,29 @@
+{
+ "id": "66300665d1e7fa03",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد نفر شب اقامت سفرهای با اقامت شبانه بومی به تفکیک نوع اقامتگاه",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22475",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/275",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_nafar%20shab_overnighr_domestic_Accommodation_y1404-14050922125042.xlsx",
+   "name": "ts_nafar shab_overnighr_domestic_Accommodation_y1404-14050922125042.xlsx",
+   "ext": "xlsx",
+   "size": 13415,
+   "sha256": "8143035e05fd307d048ddb97d0fefcf50df1125373697051c095e650907f67b2",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-8143035e05.xlsx"
+  }
+ ]
+}
