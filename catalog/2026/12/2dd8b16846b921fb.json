@@ -1,0 +1,29 @@
+{
+ "id": "2dd8b16846b921fb",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد سفرهای بومی بدون اقامت شبانه به تفکیک شیوه سفر",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22327",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/284",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_safar_domestic_same-day_shive_safar_y1404-14050922132459.xlsx",
+   "name": "ts_safar_domestic_same-day_shive_safar_y1404-14050922132459.xlsx",
+   "ext": "xlsx",
+   "size": 12228,
+   "sha256": "2ebc31f7c21d82439ce9c7b421e14c4af82383eb094dddbee10dcf7dc6eaa67a",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-2ebc31f7c2.xlsx"
+  }
+ ]
+}
