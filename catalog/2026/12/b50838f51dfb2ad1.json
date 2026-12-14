@@ -1,0 +1,29 @@
+{
+ "id": "b50838f51dfb2ad1",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد نفر شب اقامت سفرهای انجام شده به تفکیک استان مقصد",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22498",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/277",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_nafar%20shab_safar_ostan_maghsad_y1404-14050922125804.xlsx",
+   "name": "ts_nafar shab_safar_ostan_maghsad_y1404-14050922125804.xlsx",
+   "ext": "xlsx",
+   "size": 19058,
+   "sha256": "c2a2e7e4f0bd95882afcb97939eba376924a90c6ed1822bf53fe02a44256b303",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-c2a2e7e4f0.xlsx"
+  }
+ ]
+}
