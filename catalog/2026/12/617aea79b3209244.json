@@ -1,0 +1,29 @@
+{
+ "id": "617aea79b3209244",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی تعداد سفرهای انجام شده بدون اقامت شبانه به تفکیک استان های بازدید شده",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22500",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/289",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_safar_same-day_ostan_bazdid_y1404-14050922140535.xlsx",
+   "name": "ts_safar_same-day_ostan_bazdid_y1404-14050922140535.xlsx",
+   "ext": "xlsx",
+   "size": 19173,
+   "sha256": "5d8a15c48f41c811257ab49db42a1c43288827a7ac59749f697775337b49f45c",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-5d8a15c48f.xlsx"
+  }
+ ]
+}
