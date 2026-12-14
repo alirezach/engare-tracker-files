@@ -1,0 +1,29 @@
+{
+ "id": "d8175adaf4c8f569",
+ "source": "government:1",
+ "source_title": "مرکز آمار ایران",
+ "title": "سری زمانی هزینه سفرهای بومی بدون اقامت شبانه خانوارها به تفکیک اقلام اصلی هزینه",
+ "title_fa": null,
+ "url": "https://amar.org.ir/statistical-information/statid/22476",
+ "published": "2026-12-13",
+ "first_seen": "2026-12-14T07:38:30Z",
+ "type": "data",
+ "topics": [
+  "population"
+ ],
+ "formats": [
+  "XLSX"
+ ],
+ "summary": "دوره: فصلی/ سه‌ماه یکبار · نوع: سری زمانی",
+ "telegram": "https://t.me/engaretracker/269",
+ "files": [
+  {
+   "url": "https://amar.org.ir/Portals/0/Statistics/ts_hazine_safar_domestic_same%20day_aghlam_asli_y1404.-14050922122857.xlsx",
+   "name": "ts_hazine_safar_domestic_same day_aghlam_asli_y1404.-14050922122857.xlsx",
+   "ext": "xlsx",
+   "size": 14332,
+   "sha256": "94969500ab5f5782ed1ba553b327865ee1ca4cff25223ea5b128c3ac88d2721c",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/government-1-202612-94969500ab.xlsx"
+  }
+ ]
+}
