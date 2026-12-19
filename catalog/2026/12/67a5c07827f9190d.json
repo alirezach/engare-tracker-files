@@ -1,0 +1,29 @@
+{
+ "id": "67a5c07827f9190d",
+ "source": "international:22",
+ "source_title": "HDX — Humanitarian Data Exchange",
+ "title": "SDG 4 Global and Thematic indicator list",
+ "title_fa": "فهرست شاخص‌های جهانی و موضوعی هدف ۴ توسعهٔ پایدار",
+ "url": "https://data.humdata.org/dataset/50bbd64d-9dcb-4576-bde8-f4b59184e963/resource/720fad13-bd99-4cdc-8da7-7334065ba3a3/download/sdg_indicatorlist_irn.csv",
+ "published": null,
+ "first_seen": "2026-12-19T22:52:21Z",
+ "type": "data",
+ "topics": [
+  "education"
+ ],
+ "formats": [
+  "CSV"
+ ],
+ "summary": "",
+ "telegram": "https://t.me/engaretracker/300",
+ "files": [
+  {
+   "url": "https://data.humdata.org/dataset/50bbd64d-9dcb-4576-bde8-f4b59184e963/resource/720fad13-bd99-4cdc-8da7-7334065ba3a3/download/sdg_indicatorlist_irn.csv",
+   "name": "sdg_indicatorlist_irn.csv",
+   "ext": "csv",
+   "size": 427801,
+   "sha256": "674987a86362e8078ece66934d08d75310b5bf9cc949a900dd2dc43b8c8c68df",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/international-22-202612-674987a863.csv"
+  }
+ ]
+}
