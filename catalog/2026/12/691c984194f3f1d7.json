@@ -1,0 +1,30 @@
+{
+ "id": "691c984194f3f1d7",
+ "source": "international:22",
+ "source_title": "HDX — Humanitarian Data Exchange",
+ "title": "Other Policy Relevant Indicators metadata",
+ "title_fa": "فرادادهٔ سایر شاخص‌های مرتبط با سیاست",
+ "url": "https://data.humdata.org/dataset/50bbd64d-9dcb-4576-bde8-f4b59184e963/resource/1694b64a-9817-454d-b5a0-b41e2a357f58/download/opri_metadata_irn.csv",
+ "published": null,
+ "first_seen": "2026-12-19T22:56:42Z",
+ "type": "data",
+ "topics": [
+  "education",
+  "population"
+ ],
+ "formats": [
+  "CSV"
+ ],
+ "summary": "",
+ "telegram": "https://t.me/engaretracker/294",
+ "files": [
+  {
+   "url": "https://data.humdata.org/dataset/50bbd64d-9dcb-4576-bde8-f4b59184e963/resource/1694b64a-9817-454d-b5a0-b41e2a357f58/download/opri_metadata_irn.csv",
+   "name": "opri_metadata_irn.csv",
+   "ext": "csv",
+   "size": 1647769,
+   "sha256": "07e22542d31aae3b6b993ddfdef4e37bdb7521ae9cc739c4d6ac25e6d01cb217",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/international-22-202612-07e22542d3.csv"
+  }
+ ]
+}
