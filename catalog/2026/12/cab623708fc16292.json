@@ -1,0 +1,29 @@
+{
+ "id": "cab623708fc16292",
+ "source": "international:22",
+ "source_title": "HDX — Humanitarian Data Exchange",
+ "title": "SDG 4 Global and Thematic data",
+ "title_fa": "داده‌های جهانی و موضوعی هدف ۴ توسعهٔ پایدار",
+ "url": "https://data.humdata.org/dataset/50bbd64d-9dcb-4576-bde8-f4b59184e963/resource/4eaa37d1-0dd4-40a7-b9f1-935823474029/download/sdg_data_irn.csv",
+ "published": null,
+ "first_seen": "2026-12-19T22:52:21Z",
+ "type": "data",
+ "topics": [
+  "education"
+ ],
+ "formats": [
+  "CSV"
+ ],
+ "summary": "",
+ "telegram": "https://t.me/engaretracker/301",
+ "files": [
+  {
+   "url": "https://data.humdata.org/dataset/50bbd64d-9dcb-4576-bde8-f4b59184e963/resource/4eaa37d1-0dd4-40a7-b9f1-935823474029/download/sdg_data_irn.csv",
+   "name": "sdg_data_irn.csv",
+   "ext": "csv",
+   "size": 320374,
+   "sha256": "99da370d15a9951c494c46209ef973d45ed074fc43f1082149901fc6bc7c4449",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/international-22-202612-99da370d15.csv"
+  }
+ ]
+}
