@@ -1,0 +1,30 @@
+{
+ "id": "d0c98c4b9cb3b75b",
+ "source": "international:22",
+ "source_title": "HDX — Humanitarian Data Exchange",
+ "title": "Demographic and Socio-economic data",
+ "title_fa": "داده‌های جمعیتی و اقتصادی-اجتماعی",
+ "url": "https://data.humdata.org/dataset/50bbd64d-9dcb-4576-bde8-f4b59184e963/resource/3d627cae-f25e-4835-889b-69aae62bcaff/download/dem_data_irn.csv",
+ "published": null,
+ "first_seen": "2026-12-19T22:54:17Z",
+ "type": "data",
+ "topics": [
+  "population",
+  "education"
+ ],
+ "formats": [
+  "CSV"
+ ],
+ "summary": "",
+ "telegram": "https://t.me/engaretracker/298",
+ "files": [
+  {
+   "url": "https://data.humdata.org/dataset/50bbd64d-9dcb-4576-bde8-f4b59184e963/resource/3d627cae-f25e-4835-889b-69aae62bcaff/download/dem_data_irn.csv",
+   "name": "dem_data_irn.csv",
+   "ext": "csv",
+   "size": 60554,
+   "sha256": "6308d1557d8d390b54c7b5ef9a3c4814a34d2347250bd9be8bfbfdbbdc785713",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/international-22-202612-6308d1557d.csv"
+  }
+ ]
+}
