@@ -1,0 +1,30 @@
+{
+ "id": "9b62fecef11cf643",
+ "source": "research:7",
+ "source_title": "معاونت بررسی‌های اقتصادی اتاق بازرگانی تهران",
+ "title": "اقتصادسنج (شماره ۲۷) | اقتصاد در تنگنا؛ آزمون تاب‌آوری",
+ "title_fa": null,
+ "url": "https://economy.tccim.ir/fulldoc?nid=2390",
+ "published": "2026-12-19",
+ "first_seen": "2026-12-19T13:30:28Z",
+ "type": "report",
+ "topics": [
+  "economy",
+  "labour"
+ ],
+ "formats": [
+  "PDF"
+ ],
+ "summary": "",
+ "telegram": "https://t.me/engaretracker/293",
+ "files": [
+  {
+   "url": "https://www.tccim.ir/downloadfile?file=2222_2.pdf&source=ec",
+   "name": "2222_2.pdf",
+   "ext": "pdf",
+   "size": 6504778,
+   "sha256": "4cb1019771a15603f8a518b9712c8eff748cdafc2452a20b947617438cd127f0",
+   "mirror_url": "https://github.com/alirezach/engare-tracker-files/releases/download/files-2026-12/research-7-202612-4cb1019771.pdf"
+  }
+ ]
+}
